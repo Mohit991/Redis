@@ -20,7 +20,7 @@
 - Before querying the db, first check the redis if data is already there in chache.
 - If data is there, it is cache hit and you return this data directly without querying the db.
 - If data is not there, it is chache miss, you must query the db and then fetch data and possible put in cache for future.
-- TTL - Time to Live, for how much time our data in cache is valid. After this time, data is invalidated and we must fetch it from db and put in cache.
+- TTL - Time to Live, for how much time our data in cache is valid. After this time, data is invalidated and we must fetch it from db and put in cache. We will specify this while setting value in redis. 
 
 ## Dependency
 - **spring-boot-starter-data-redis**
